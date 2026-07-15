@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "onenote": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "./scripts/run-onenote-mcp.ps1"
+      ],
+      "cwd": ".",
+      "env": {}
+    }
+  }
+}

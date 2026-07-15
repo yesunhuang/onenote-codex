@@ -1,0 +1,28 @@
+# OneNote Codex authentication and runtime state
+**/.data/
+**/CodexOneNote/
+**/token.json
+**/pending-auth.json
+**/pending-writes.json
+**/policy.json
+**/config.json
+
+# Local environment files
+.env
+.env.*
+!.env.example
+node_modules/
+*.log
+*.tmp
+
+# OneNote and round-trip review artifacts
+*.one
+*.onetoc2
+/artifacts/
+/exports/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,26 @@
+{
+  "name": "onenote-codex",
+  "version": "0.1.1+codex.20260715013705",
+  "description": "Local OneNote MCP server for Codex with notebook allowlists and policy-guided write confirmation.",
+  "author": {
+    "name": "yesunhuang"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OneNote Codex",
+    "shortDescription": "Read and edit approved OneNote notebooks.",
+    "longDescription": "OneNote Codex connects Codex to Microsoft OneNote through Microsoft Graph. It exposes only user-approved notebooks, blocks denied notebooks, and uses policy-guided confirmation contexts for existing-page changes while allowing new pages and same-task verification fixes to proceed automatically.",
+    "developerName": "yesunhuang",
+    "category": "Productivity",
+    "capabilities": [
+      "MCP server",
+      "Microsoft Graph",
+      "Bidirectional Markdown transcription",
+      "Native OneNote equations",
+      "Notebook allowlist",
+      "Policy-guided write confirmation"
+    ],
+    "defaultPrompt": "Use OneNote only through the approved notebook allowlist. Never attempt to access denied or unconfigured notebooks."
+  },
+  "mcpServers": "./.mcp.json"
+}

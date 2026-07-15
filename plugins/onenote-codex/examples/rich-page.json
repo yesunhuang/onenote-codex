@@ -1,0 +1,53 @@
+{
+  "title": "OneNote rich-content example",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Inline mathematics"
+    },
+    {
+      "type": "paragraph",
+      "runs": [
+        { "text": "Einstein's relation " },
+        {
+          "mathml": "<mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>c</mi><mn>2</mn></msup>",
+          "altText": "E equals m c squared"
+        },
+        { "text": " is inline with its surrounding text. " },
+        {
+          "link": {
+            "text": "Read more",
+            "href": "https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence"
+          }
+        },
+        { "text": "." }
+      ]
+    },
+    {
+      "type": "math",
+      "mathml": "<mfrac><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mi>c</mi></mfrac>",
+      "altText": "the quantity a plus b over c"
+    },
+    {
+      "type": "table",
+      "dataId": "symbols",
+      "headers": ["Symbol", "Meaning"],
+      "rows": [
+        [{ "runs": [{ "mathml": "<mi>E</mi>" }] }, "energy"],
+        [{ "runs": [{ "mathml": "<mi>m</mi>" }] }, "mass"]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "To add a local picture, replace the next block's src with a file property such as figures/setup.png."
+    },
+    {
+      "type": "image",
+      "src": "https://upload.wikimedia.org/wikipedia/commons/7/73/Albert_Einstein_Head.jpg",
+      "alt": "Albert Einstein",
+      "width": 240,
+      "dataId": "example-picture"
+    }
+  ]
+}
